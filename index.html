@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Le Brief">
+<title>Le Brief — Journal quotidien</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#151922;--muted:#747b88;--line:#e7e9ee;--accent:#315efb;--soft:#eaf0ff;--green:#16845b;--shadow:0 8px 28px rgba(20,30,55,.06)}
+body[data-theme="dark"]{--bg:#10131a;--card:#1a1f2a;--ink:#f2f4f8;--muted:#a0a8b7;--line:#2c3341;--accent:#8ba5ff;--soft:#222e4d;--green:#4bc69a;--shadow:0 8px 28px rgba(0,0,0,.22)}
+body[data-theme="dark"] .top{background:rgba(16,19,26,.94);border-bottom-color:#252b37}
+body[data-theme="dark"] .iconbtn,body[data-theme="dark"] .story,body[data-theme="dark"] .panel,body[data-theme="dark"] .empty{background:var(--card);color:var(--ink);border-color:var(--line)}
+body[data-theme="dark"] .cat{background:#1a1f2a;color:#c3cad6;border-color:#343b49}
+body[data-theme="dark"] .cat.active{background:#222e4d;color:#a9bcff;border-color:#465b91}
+body[data-theme="dark"] .bottom{background:rgba(26,31,42,.95);border-top-color:var(--line)}
+body[data-theme="dark"] .secondary,body[data-theme="dark"] .move,body[data-theme="dark"] .answer{background:#252c39;color:#e8ebf2;border-color:#3a4352}
+body[data-theme="dark"] .answer.correct{background:#18392f;border-color:#347a61}
+body[data-theme="dark"] .answer.wrong{background:#402529;border-color:#8e4d55}
+body[data-theme="dark"] .sheet{background:var(--bg)}
+body[data-theme="dark"] .notice{background:#342b1d;border-color:#5b492d;color:#f0c77e}
+body[data-theme="dark"] .hero{background:linear-gradient(135deg,#10182b,#263b70)}
+body[data-theme="dark"] .progress{background:#303746}
+body[data-theme="dark"] .switch{background:#4b5362}
+body[data-theme="dark"] .switch.on{background:var(--accent)}
+body[data-theme="dark"] .panel p,body[data-theme="dark"] .articlebody{color:#c3cad6}
+body[data-theme="dark"] .articlebody h3{color:#f2f4f8}
+body[data-theme="dark"] .date,body[data-theme="dark"] .sectionhead span,body[data-theme="dark"] .storymeta,body[data-theme="dark"] .source,body[data-theme="dark"] .smallmuted{color:#9ba5b6}
+body[data-theme="dark"] .close{background:#303746;color:#f2f4f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:92px}button{font:inherit;cursor:pointer;border:0} .app{max-width:680px;margin:auto;min-height:100vh}.top{padding:18px 20px 10px;position:sticky;top:0;background:rgba(245,246,248,.94);backdrop-filter:blur(16px);z-index:5;border-bottom:1px solid rgba(230,232,238,.7)}.topline{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:25px;letter-spacing:-1.1px}.brand span{color:var(--accent)}.date{font-size:12px;color:var(--muted);margin-top:4px}.iconbtn{background:#fff;border:1px solid var(--line);width:40px;height:40px;border-radius:14px;font-size:18px}.tabs{display:flex;gap:8px;margin:17px 0 2px}.tab{padding:9px 14px;border-radius:999px;background:transparent;color:var(--muted);font-weight:700;font-size:13px}.tab.active{background:var(--ink);color:#fff}.categories{display:flex;gap:8px;overflow:auto;padding:13px 20px 12px;scrollbar-width:none}.categories::-webkit-scrollbar{display:none}.cat{white-space:nowrap;border:1px solid var(--line);background:#fff;color:#596170;padding:9px 13px;border-radius:999px;font-size:13px;font-weight:650}.cat.active{background:var(--soft);border-color:#cbd8ff;color:var(--accent)}main{padding:10px 18px 24px}.eyebrow{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:800;color:var(--accent)}h1{font-size:29px;letter-spacing:-1.1px;line-height:1.12;margin:7px 0 7px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 18px}.hero{background:linear-gradient(135deg,#17223c,#344e8e);color:white;border-radius:23px;padding:20px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);margin-bottom:20px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.07);right:-45px;top:-50px}.hero .eyebrow{color:#b9c9ff}.hero h2{font-size:23px;line-height:1.16;letter-spacing:-.6px;max-width:390px;margin:12px 0}.hero p{color:#d8def0;font-size:13px;line-height:1.45;max-width:440px;margin:0}.hero .read{margin-top:16px;color:#fff;font-size:12px;font-weight:750}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:20px 2px 12px}.sectionhead h3{margin:0;font-size:18px;letter-spacing:-.4px}.sectionhead span{font-size:12px;color:var(--muted)}.story{display:flex;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:13px;margin-bottom:10px;box-shadow:0 3px 12px rgba(20,30,55,.025);width:100%;text-align:left;color:inherit}.storytext{flex:1;min-width:0}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.8px;font-weight:800;color:var(--accent)}.story h4{font-size:16px;line-height:1.25;margin:6px 0}.story p{font-size:12px;color:var(--muted);line-height:1.4;margin:0}.storymeta{font-size:10px;color:#9aa0aa;margin-top:9px}.thumb{width:88px;min-width:88px;height:88px;border-radius:13px;background:linear-gradient(145deg,#dce5ff,#9db4ef);display:grid;place-items:center;font-size:30px}.empty{padding:28px 18px;text-align:center;color:var(--muted);background:#fff;border-radius:18px;border:1px solid var(--line)}.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.94);backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:8}.bottominner{width:100%;max-width:620px;display:flex;justify-content:space-around}.nav{background:transparent;color:#89909c;font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:70px}.nav b{font-size:20px;font-weight:500}.nav.active{color:var(--accent)}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}.panel h2{font-size:21px;margin:5px 0 9px;letter-spacing:-.5px}.panel p{font-size:14px;line-height:1.6;color:#535b69}.pill{display:inline-block;background:var(--soft);color:var(--accent);border-radius:999px;padding:6px 10px;font-size:11px;font-weight:800}.primary{background:var(--accent);color:white;padding:13px 17px;border-radius:13px;font-weight:750;width:100%;margin-top:12px}.secondary{background:#f0f2f6;color:#303746;padding:11px 14px;border-radius:12px;font-weight:700}.actions{display:flex;gap:8px}.actions button{flex:1}.question{font-size:17px;font-weight:750;line-height:1.4;margin:14px 0}.answer{display:block;width:100%;text-align:left;background:#f6f7fa;border:1px solid var(--line);padding:13px;border-radius:13px;margin:8px 0;color:var(--ink)}.answer.selected{border-color:var(--accent);background:var(--soft)}.answer.correct{border-color:#65b895;background:#e9f8f1}.answer.wrong{border-color:#e39a9a;background:#fff0f0}.settingrow{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.settingrow:last-child{border:0}.settingrow .name{flex:1;font-weight:650;font-size:14px}.switch{width:44px;height:26px;border-radius:99px;background:#d9dde5;padding:3px;transition:.2s}.switch:after{content:"";display:block;width:20px;height:20px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px #0002}.switch.on{background:var(--accent)}.switch.on:after{transform:translateX(18px)}.move{background:#f1f3f7;border-radius:8px;padding:5px 9px;color:#5d6572}.modal{position:fixed;inset:0;background:rgba(12,18,30,.45);z-index:20;display:none;align-items:flex-end;justify-content:center}.modal.open{display:flex}.sheet{background:var(--bg);border-radius:24px 24px 0 0;padding:24px 20px calc(25px + env(safe-area-inset-bottom));width:100%;max-width:680px;max-height:88vh;overflow:auto}.close{float:right;background:#e8eaf0;border-radius:50%;width:34px;height:34px;font-size:18px}.articlebody{font-size:15px;line-height:1.7;color:#343b49}.articlebody h3{font-size:16px;color:var(--ink);margin-top:22px}.source{font-size:11px;color:#8b929e;margin-top:20px}.notice{font-size:12px;line-height:1.5;color:#8a5a16;background:#fff6e6;border:1px solid #f1dfbd;padding:11px 13px;border-radius:12px;margin:15px 0}.hidden{display:none!important}.progress{height:8px;background:#e9ecf2;border-radius:99px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:var(--accent);width:0}.smallmuted{font-size:12px;color:var(--muted)}@media(min-width:600px){main{padding-left:26px;padding-right:26px}.categories{padding-left:26px;padding-right:26px}.top{padding-left:26px;padding-right:26px}}
+.refreshbar{margin:0 20px 2px;padding:0 2px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted)}.refreshbar span{display:flex;flex-direction:column;gap:2px}.refreshbar b{font-size:11px;color:var(--ink)}.refreshbar small{font-size:10px}.refreshbar strong{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}@media(min-width:600px){.refreshbar{margin-left:26px;margin-right:26px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="topline"><div><div class="brand">le<span>.</span>brief</div><div class="date" id="todayDate"></div></div><button class="iconbtn" aria-label="Réglages" onclick="showPage('settings')">⚙</button></div>
+</header>
+<div id="categoryBar" class="categories"></div>
+ <div id="refreshBar" class="refreshbar"><span><b>Prochain renouvellement</b><small>Tous les jours à 7 h · heure de Paris</small></span><strong id="countdown">Calcul…</strong></div>
+<main id="newsPage">
+ <div class="eyebrow">Le point sur l'essentiel</div><h1>Bonjour.<br>Voici ce qu'il faut savoir.</h1><p class="sub">Un tour d'horizon pour comprendre le monde, sans y passer des heures.</p>
+ <div id="heroSlot"></div>
+ <div class="sectionhead"><h3>À la une</h3><span id="storyCount"></span></div><div id="storyList"></div>
+ <div class="smallmuted" id="newsStatus" style="text-align:center;margin:14px 0 0"></div>
+</main>
+<main id="culturePage" class="hidden">
+ <div class="eyebrow">Une nouvelle connaissance à chaque visite</div><h1>La culture<br>en petites doses.</h1><p class="sub">Des sujets renouvelés à découvrir, approfondir et retenir, grâce à une source de connaissances externe.</p>
+ <div id="cultureCard"></div><div class="sectionhead"><h3>Ta mémoire</h3><span id="learnedCount">0 notion</span></div><div class="panel"><div style="display:flex;justify-content:space-between;align-items:center"><b>Notions apprises</b><span class="pill" id="progressLabel">0 au total</span></div><div class="progress"><span id="progressBar"></span></div><p class="smallmuted">Les fiches que tu approfondis sont conservées dans ta bibliothèque et peuvent revenir dans les quiz. Les sujets viennent de Wikipédia et sont accompagnés de leur source.</p><button class="secondary" style="width:100%" onclick="startQuiz()">Lancer un quiz cumulatif</button></div>
+ <div id="quizArea"></div>
+</main>
+<main id="settingsPage" class="hidden">
+ <div class="eyebrow">Personnalisation</div><h1>Ton journal,<br>tes choix.</h1><p class="sub">Choisis les sujets qui t'intéressent et organise leur ordre d'apparition.</p>
+ <div class="panel"><h2>Actualités</h2><p class="smallmuted">La collecte automatique est effectuée par GitHub chaque jour, même lorsque le site est fermé. À chaque ouverture, Le Brief recharge les dernières données publiées. Si la collecte du jour tarde, tu peux la lancer depuis GitHub.</p><button class="primary" style="margin-top:4px" onclick="openManualUpdate()">↻ Lancer une collecte maintenant</button><button class="secondary" style="width:100%;margin-top:9px" onclick="refreshPublishedNews()">Recharger les données publiées</button><div class="smallmuted" id="refreshFeedback" style="margin-top:10px"></div></div><div class="panel"><h2>Apparence</h2><p class="smallmuted">Choisis le thème qui te convient. Ton choix sera conservé sur cet appareil.</p><div id="themeOptions" class="actions"></div></div><div class="panel"><h2>Mes catégories</h2><p class="smallmuted">Active les rubriques que tu veux retrouver dans le journal. Utilise les flèches pour changer leur ordre.</p><div id="settingsCats"></div></div>
+ <div class="panel"><h2>Le Brief est prêt !</h2><p>Ton journal quotidien et ta culture générale sont réunis dans cette application. Les préférences, les catégories et ta progression sont conservées sur cet appareil. Tu peux réinitialiser tes données à tout moment pour repartir de zéro.</p><button class="secondary" style="width:100%" onclick="resetData()">Réinitialiser mes données</button></div>
+</main>
+</div>
+<nav class="bottom"><div class="bottominner"><button class="nav active" id="navNews" onclick="showPage('news')"><b>📰</b>Journal</button><button class="nav" id="navCulture" onclick="showPage('culture')"><b>🧠</b>Culture G</button><button class="nav" id="navSettings" onclick="showPage('settings')"><b>⚙</b>Réglages</button></div></nav>
+<div class="modal" id="articleModal" onclick="if(event.target===this)closeArticle()"><div class="sheet"><button class="close" onclick="closeArticle()">×</button><div id="articleContent"></div></div></div>
+<script>
+const categories=[
+ {id:'France',emoji:'🇫🇷',on:true},{id:'Monde',emoji:'🌍',on:true},{id:'Politique',emoji:'🏛️',on:true},{id:'Sport',emoji:'⚽',on:true},
+ {id:'Économie',emoji:'💶',on:true},{id:'Sciences & tech',emoji:'🔬',on:true},{id:'Culture',emoji:'🎭',on:true},{id:'Faits divers',emoji:'🚨',on:false}
+];
+// V3 : aucune actualité fictive. Les articles viennent de data/news.json.
+let newsStories = [];
+let newsLoadError = false;
+const cultureLessons=[
+ {title:'Pourquoi le ciel est-il bleu ?',field:'Physique',short:'La lumière du Soleil semble blanche, mais elle est composée de plusieurs couleurs.',long:'La lumière solaire est composée de différentes longueurs d’onde. En traversant l’atmosphère, elle rencontre les molécules de l’air, qui diffusent davantage les courtes longueurs d’onde, notamment le bleu. Ce phénomène porte le nom de diffusion de Rayleigh.\\n\\nAu coucher du Soleil, la lumière traverse une plus grande épaisseur d’atmosphère : une partie importante du bleu est diffusée hors de notre ligne de vision, ce qui laisse davantage apparaître les tons rouges et orangés.',question:'Quel phénomène explique principalement la couleur bleue du ciel ?',answers:['La réflexion sur les océans','La diffusion de Rayleigh','La rotation de la Terre','La pollution lumineuse'],correct:1,explain:'La diffusion de Rayleigh disperse davantage les courtes longueurs d’onde, dont le bleu.'},
+ {title:'La bibliothèque d’Alexandrie',field:'Histoire',short:'Dans l’Antiquité, Alexandrie fut l’un des grands centres intellectuels du monde méditerranéen.',long:'Fondée au début de l’époque hellénistique en Égypte, la bibliothèque d’Alexandrie était associée au Mouseion, une institution consacrée aux savoirs et à la recherche. Elle symbolise l’ambition de rassembler et d’étudier les textes du monde connu.\\n\\nSon histoire exacte, son organisation et les circonstances de sa disparition sont complexes : l’image d’un unique incendie qui aurait détruit toute la collection est une simplification.',question:'À quelle période la bibliothèque d’Alexandrie se développe-t-elle ?',answers:['Au Moyen Âge','À l’époque hellénistique','À la Renaissance','Au XIXe siècle'],correct:1,explain:'Elle se développe à l’époque hellénistique, après les conquêtes d’Alexandre le Grand.'},
+ {title:'Le nombre d’or',field:'Mathématiques & art',short:'Un rapport mathématique souvent associé à certaines compositions artistiques et formes naturelles.',long:'Le nombre d’or, généralement noté φ (phi), vaut environ 1,618. Il apparaît lorsqu’un segment est partagé de telle sorte que le rapport du tout à la grande partie est égal au rapport de la grande partie à la petite.\\n\\nOn le retrouve dans certaines constructions géométriques et il est souvent évoqué dans l’histoire de l’art. Attention toutefois : son utilisation systématique dans les œuvres célèbres est parfois exagérée.',question:'Quelle est l’approximation usuelle du nombre d’or ?',answers:['1,414','1,618','2,718','3,142'],correct:1,explain:'Le nombre d’or vaut environ 1,618.'}
+];
+
+const moreCultureLessons=[{"title": "Pourquoi les flamants roses sont-ils roses ?", "field": "Biologie", "short": "Leur couleur vient des pigments présents dans leur alimentation.", "long": "Les flamants roses consomment notamment de petits crustacés et des algues contenant des caroténoïdes, des pigments naturels. Ces molécules sont transformées et déposées dans leurs plumes, leur peau et leur bec. La couleur dépend donc en partie de leur alimentation.", "question": "Quel élément contribue à la couleur rose des flamants ?", "answers": ["Les caroténoïdes", "La température de l’eau", "Le magnétisme terrestre", "La couleur du soleil"], "correct": 0, "explain": "La bonne réponse est : Les caroténoïdes."}, {"title": "Qui a peint Guernica ?", "field": "Histoire de l’art", "short": "Une œuvre monumentale de Pablo Picasso, réalisée en réaction au bombardement de la ville basque.", "long": "Peint en 1937, Guernica de Pablo Picasso dénonce les violences de la guerre à travers une composition monumentale en noir, blanc et gris. L’œuvre est devenue un symbole artistique de la souffrance des populations civiles et de la dénonciation de la guerre.", "question": "Quel artiste a peint Guernica ?", "answers": ["Pablo Picasso", "Claude Monet", "Salvador Dalí", "Vincent van Gogh"], "correct": 0, "explain": "La bonne réponse est : Pablo Picasso."}, {"title": "Pourquoi la Tour Eiffel a-t-elle été construite ?", "field": "Histoire", "short": "Elle fut conçue comme pièce maîtresse de l’Exposition universelle de 1889 à Paris.", "long": "Construite pour l’Exposition universelle de 1889, organisée à l’occasion du centenaire de la Révolution française, la tour devait montrer le savoir-faire industriel et technique français. D’abord controversée, elle est devenue un symbole de Paris.", "question": "Pour quel événement la Tour Eiffel a-t-elle été construite ?", "answers": ["L’Exposition universelle de 1889", "Les Jeux olympiques de 1900", "La première ligne de métro"], "correct": 0, "explain": "La bonne réponse est : L’Exposition universelle de 1889."}, {"title": "Qu’est-ce que la photosynthèse ?", "field": "Biologie", "short": "Un processus par lequel les végétaux utilisent l’énergie lumineuse pour fabriquer de la matière organique.", "long": "La photosynthèse permet à de nombreux organismes, dont les plantes, d’utiliser l’énergie lumineuse pour transformer l’eau et le dioxyde de carbone en matière organique. Elle libère aussi du dioxygène. Elle joue un rôle majeur dans les écosystèmes et le cycle du carbone.", "question": "Quel gaz est libéré lors de la photosynthèse ?", "answers": ["Le dioxygène", "Le diazote", "L’hydrogène"], "correct": 0, "explain": "La bonne réponse est : Le dioxygène."}, {"title": "Pourquoi les pyramides d’Égypte ont-elles été construites ?", "field": "Histoire", "short": "Elles servaient principalement de monuments funéraires pour les pharaons de l’Ancien Empire.", "long": "Les grandes pyramides de l’Ancien Empire égyptien étaient des complexes funéraires royaux. Elles témoignent de l’organisation politique, religieuse et technique de l’Égypte ancienne. Leur construction mobilisait des savoir-faire et une main-d’œuvre organisée.", "question": "Quelle était principalement la fonction des pyramides royales ?", "answers": ["Une fonction funéraire", "Des observatoires météo", "Des palais de justice"], "correct": 0, "explain": "La bonne réponse est : Une fonction funéraire."}, {"title": "Qu’est-ce qu’une langue romane ?", "field": "Linguistique", "short": "Une langue issue de l’évolution du latin parlé dans différentes régions de l’ancien Empire romain.", "long": "Le français, l’espagnol, l’italien, le portugais et le roumain appartiennent aux langues romanes. Elles descendent du latin populaire, qui a évolué différemment selon les régions et les contacts avec d’autres langues.", "question": "De quelle langue les langues romanes sont-elles issues ?", "answers": ["Le latin", "Le grec ancien", "Le germanique"], "correct": 0, "explain": "La bonne réponse est : Le latin."}, {"title": "Pourquoi la Lune change-t-elle d’apparence ?", "field": "Astronomie", "short": "Les phases lunaires dépendent de la portion éclairée visible depuis la Terre.", "long": "La Lune ne produit pas sa propre lumière : elle réfléchit celle du Soleil. En tournant autour de la Terre, la position relative du Soleil, de la Terre et de la Lune change. Nous voyons alors différentes portions de sa moitié éclairée : ce sont les phases lunaires.", "question": "Qu’est-ce qui explique les phases de la Lune ?", "answers": ["La portion éclairée visible depuis la Terre", "Les nuages terrestres", "L’ombre de Mars"], "correct": 0, "explain": "La bonne réponse est : La portion éclairée visible depuis la Terre."}, {"title": "Qui était Nelson Mandela ?", "field": "Histoire", "short": "Un dirigeant sud-africain devenu une figure majeure de la lutte contre l’apartheid.", "long": "Nelson Mandela a combattu le système de ségrégation raciale institutionnalisée en Afrique du Sud, appelé apartheid. Après de longues années d’emprisonnement, il a participé à la transition démocratique et est devenu président en 1994.", "question": "Quel système Mandela a-t-il combattu ?", "answers": ["L’apartheid", "La colonisation", "La guerre froide"], "correct": 0, "explain": "La bonne réponse est : L’apartheid."}, {"title": "Qu’est-ce qu’un sonnet ?", "field": "Littérature", "short": "Un poème de forme fixe composé traditionnellement de quatorze vers.", "long": "Le sonnet est une forme poétique composée de quatorze vers, généralement répartis en deux quatrains et deux tercets dans la tradition française. Il permet de développer une idée, une émotion ou un raisonnement en suivant une architecture resserrée.", "question": "Combien de vers compte traditionnellement un sonnet ?", "answers": ["Quatorze", "Dix vers", "Vingt vers"], "correct": 0, "explain": "La bonne réponse est : Quatorze."}, {"title": "Pourquoi le mont Everest est-il si haut ?", "field": "Géographie", "short": "Il se situe dans l’Himalaya, une chaîne formée par la collision de plaques tectoniques.", "long": "L’Himalaya s’est formé à la suite de la convergence puis de la collision entre la plaque indienne et la plaque eurasienne. Cette dynamique tectonique continue de modifier la région et contribue à l’élévation des montagnes.", "question": "Quel phénomène géologique a contribué à former l’Himalaya ?", "answers": ["La collision de plaques tectoniques", "L’érosion marine", "Une éruption récente"], "correct": 0, "explain": "La bonne réponse est : La collision de plaques tectoniques."}, {"title": "Qu’est-ce que le Bauhaus ?", "field": "Architecture & design", "short": "Une école allemande qui a profondément marqué l’architecture et le design modernes.", "long": "Fondé en 1919 par Walter Gropius, le Bauhaus cherchait à rapprocher arts, artisanat, architecture et industrie. Son approche privilégiait la fonction, la simplicité des formes et l’expérimentation des matériaux. Son influence reste visible dans le design contemporain.", "question": "En quelle année le Bauhaus a-t-il été fondé ?", "answers": ["1919", "1925", "1945"], "correct": 0, "explain": "La bonne réponse est : 1919."}, {"title": "Pourquoi le cœur bat-il ?", "field": "Biologie", "short": "Le cœur est un muscle qui propulse le sang dans l’organisme.", "long": "Le cœur se contracte de façon rythmique grâce à un système électrique interne. Il propulse le sang vers les poumons pour les échanges gazeux, puis vers les organes pour apporter oxygène et nutriments. Le rythme s’adapte aux besoins du corps.", "question": "Quel est le rôle principal du cœur ?", "answers": ["Propulser le sang", "Produire des hormones", "Digérer les aliments"], "correct": 0, "explain": "La bonne réponse est : Propulser le sang."}];
+cultureLessons.push(...moreCultureLessons);
+
+
+const defaultState={cats:categories,learned:[],scores:[],theme:'light',lessonIndex:0};
+let state;
+try{state=JSON.parse(localStorage.getItem('lebrief-state'))||JSON.parse(JSON.stringify(defaultState))}
+catch(e){state=JSON.parse(JSON.stringify(defaultState))}
+if(!Array.isArray(state.cats))state.cats=JSON.parse(JSON.stringify(categories));
+if(!Array.isArray(state.learned))state.learned=[];
+if(!Array.isArray(state.learnedLessons))state.learnedLessons=[];
+if(!Array.isArray(state.cultureSeen))state.cultureSeen=[];
+if(!Array.isArray(state.scores))state.scores=[];
+if(!state.theme)state.theme='light';
+if(!Number.isInteger(state.lessonIndex))state.lessonIndex=0;
+const allowed=categories.map(c=>c.id);
+state.cats=state.cats.filter(c=>allowed.includes(c.id));
+categories.forEach(c=>{if(!state.cats.some(x=>x.id===c.id))state.cats.push({...c})});
+function save(){try{localStorage.setItem('lebrief-state',JSON.stringify(state))}catch(e){console.warn('Sauvegarde locale impossible',e)}}
+function dateLabel(){return new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Paris'}).format(new Date())}
+document.getElementById('todayDate').textContent=dateLabel();
+
+function showPage(page){
+ ['news','culture','settings'].forEach(p=>document.getElementById(p+'Page').classList.toggle('hidden',p!==page));
+ document.getElementById('categoryBar').classList.toggle('hidden',page!=='news');
+ document.getElementById('refreshBar').classList.toggle('hidden',page!=='news');
+ ['News','Culture','Settings'].forEach(x=>document.getElementById('nav'+x).classList.toggle('active',page===x.toLowerCase()));
+ if(page==='settings')renderSettings();if(page==='culture')renderCulture();
+}
+let activeCat='Tout';
+function renderCats(){
+ const active=state.cats.filter(c=>c.on),bar=document.getElementById('categoryBar');
+ bar.innerHTML='<button class="cat '+(activeCat==='Tout'?'active':'')+'" onclick="filterCat(\'Tout\')">Tout</button>'+active.map(c=>`<button class="cat ${activeCat===c.id?'active':''}" onclick="filterCat('${c.id}')">${c.emoji} ${c.id}</button>`).join('');
+}
+function filterCat(cat){activeCat=cat;renderCats();renderStories()}
+function safeText(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function formatDate(value){
+ if(!value)return 'Date non précisée';
+ const d=new Date(value);if(Number.isNaN(d.getTime()))return safeText(value);
+ return new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'}).format(d);
+}
+let visibleStories=[];
+function renderStories(){
+ const active=state.cats.filter(c=>c.on).map(c=>c.id);
+ const list=activeCat==='Tout'?active.map(cat=>newsStories.find(s=>(s.category||s.cat)===cat)).filter(Boolean):newsStories.filter(s=>(s.category||s.cat)===activeCat);
+ visibleStories=list;
+ document.getElementById('storyCount').textContent=list.length+' actualité'+(list.length>1?'s':'');
+ const hero=list[0];
+ document.getElementById('heroSlot').innerHTML=hero?`<button class="hero" style="width:100%;text-align:left" onclick="openStory(0)"><div><div class="eyebrow">${activeCat==='Tout'?'Le sujet à retenir':'À la une · '+safeText(hero.category||hero.cat)}</div><h2>${safeText(hero.title)}</h2><p>${safeText(hero.summary||hero.brief||'')}</p></div><div class="read">Lire le décryptage complet →</div></button>`:'';
+ document.getElementById('storyList').innerHTML=list.slice(1).map((s,i)=>`<button class="story" onclick="openStory(${i+1})"><div class="storytext"><div class="tag">${safeText(s.category||s.cat||'Actualité')}</div><h4>${safeText(s.title)}</h4><p>${safeText(s.summary||s.brief||'')}</p><div class="storymeta">${safeText(formatDate(s.publishedAt))} · ${safeText(s.source||'Source non précisée')}</div></div><div class="thumb">${safeText(s.emoji||'🗞️')}</div></button>`).join('');
+ if(!list.length)document.getElementById('storyList').innerHTML='<div class="empty">'+(newsLoadError?'Impossible de charger le flux. Vérifie data/news.json et ta connexion.':'Aucune actualité vérifiée disponible dans cette rubrique pour le moment.')+'</div>';
+}
+function openStory(i){
+ const s=visibleStories[i];if(!s)return;
+ const body=(s.detail||s.summary||s.brief||'Aucun résumé détaillé disponible.').split(/\n\n/).map(p=>'<p>'+safeText(p)+'</p>').join('');
+ const facts=Array.isArray(s.facts)&&s.facts.length?'<h3>Les faits importants</h3><ul>'+s.facts.map(x=>'<li>'+safeText(x)+'</li>').join('')+'</ul>':'';
+ const context=s.context?'<h3>Contexte et enjeux</h3><p>'+safeText(s.context)+'</p>':'';
+ const source=s.source?'<div class="source">Source : '+safeText(s.source)+' · '+safeText(formatDate(s.publishedAt))+(s.url?' · <a href="'+safeText(s.url)+'" target="_blank" rel="noopener noreferrer">Lire la source originale ↗</a>':'')+'</div>':'<div class="source">Source non renseignée.</div>';
+ document.getElementById('articleContent').innerHTML='<div class="eyebrow">'+safeText(s.category||s.cat||'Actualité')+' · '+safeText(formatDate(s.publishedAt))+'</div><h1 style="font-size:27px;margin:14px 0">'+safeText(s.title)+'</h1><p class="sub">'+safeText(s.summary||s.brief||'')+'</p><div class="articlebody">'+body+facts+context+'</div>'+source;
+ document.getElementById('articleModal').classList.add('open');
+}
+function closeArticle(){document.getElementById('articleModal').classList.remove('open')}
+async function loadNews(){
+ const status=document.getElementById('newsStatus');
+ try{
+  const response=await fetch('./data/news.json?v='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('HTTP '+response.status);
+  const payload=await response.json();
+  const items=Array.isArray(payload)?payload:(payload.articles||[]);
+  newsStories=items.filter(s=>s&&s.title&&(s.category||s.cat));
+  newsLoadError=false;
+  if(payload.generatedAt){
+   const parisKey=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
+   const generated=new Date(payload.generatedAt);
+   status.textContent=parisKey(generated)===parisKey(new Date())?'Actualités du jour · données générées le '+formatDate(payload.generatedAt):'Dernière collecte : '+formatDate(payload.generatedAt)+' · les données du jour ne sont pas encore publiées.';
+  }else status.textContent='Actualités chargées · sources indiquées sur chaque article';
+ }catch(e){
+  newsStories=[];newsLoadError=true;
+  status.textContent='Flux d’actualités non encore connecté : aucune actualité fictive ne sera affichée.';
+ }
+ renderStories();
+}
+async function refreshPublishedNews(){
+ const feedback=document.getElementById('refreshFeedback');
+ feedback.textContent='Recherche des dernières données publiées…';
+ await loadNews();
+ feedback.textContent=newsLoadError?'Impossible de récupérer news.json. Vérifie ta connexion.':'Les données publiées ont été rechargées. Pour lancer une nouvelle collecte RSS, utilise le bouton principal.';
+}
+function openManualUpdate(){
+ window.open('https://github.com/clmt9/lebrief/actions/workflows/actualites.yml','_blank','noopener');
+}
+function applyTheme(){document.body.dataset.theme=state.theme||'light'}
+function setTheme(theme){state.theme=theme;save();applyTheme();renderSettings()}
+function renderSettings(){
+ document.getElementById('themeOptions').innerHTML=`<button class="${state.theme==='light'?'primary':'secondary'}" style="margin:0" onclick="setTheme('light')">☀️ Clair</button><button class="${state.theme==='dark'?'primary':'secondary'}" style="margin:0" onclick="setTheme('dark')">🌙 Sombre</button>`;
+ document.getElementById('settingsCats').innerHTML=state.cats.map((c,i)=>`<div class="settingrow"><span>${c.emoji}</span><span class="name">${c.id}</span><button class="move" onclick="moveCat(${i},-1)" aria-label="Monter">↑</button><button class="move" onclick="moveCat(${i},1)" aria-label="Descendre">↓</button><button class="switch ${c.on?'on':''}" onclick="toggleCat(${i})" aria-label="Activer ${c.id}"></button></div>`).join('');
+}
+function toggleCat(i){state.cats[i].on=!state.cats[i].on;save();renderSettings();renderCats();renderStories()}
+function moveCat(i,d){const j=i+d;if(j<0||j>=state.cats.length)return;[state.cats[i],state.cats[j]]=[state.cats[j],state.cats[i]];save();renderSettings();renderCats();renderStories()}
+
+let currentLessonIndex=Number(state.lessonIndex)||0;
+let currentCultureLesson=state.currentCulture||cultureLessons[currentLessonIndex%cultureLessons.length];
+let cultureLoading=false;
+function lessonToday(){return currentCultureLesson||cultureLessons[currentLessonIndex%cultureLessons.length]}
+function updateCultureProgress(){
+ const learned=state.learnedLessons.length || state.learned.length;
+ document.getElementById('learnedCount').textContent=learned+' notion'+(learned>1?'s':'');
+ document.getElementById('progressLabel').textContent=learned+' mémorisée'+(learned>1?'s':'');
+ document.getElementById('progressBar').style.width=Math.min(100,learned/20*100)+'%';
+}
+function cultureButtons(){return `<div class="actions"><button class="primary" onclick="learnMore()">Apprendre plus</button><button class="secondary" style="margin-top:12px" onclick="nextCulture()" ${cultureLoading?'disabled':''}>${cultureLoading?'Recherche…':'Info suivante →'}</button></div>`}
+function renderCulture(){
+ const l=lessonToday();
+ document.getElementById('cultureCard').innerHTML=`<div class="panel"><span class="pill">CULTURE G · ${safeText(l.field||'Culture générale')}</span><h2 style="font-size:25px;margin-top:14px">${safeText(l.title)}</h2><p>${safeText(l.short)}</p>${l.image?`<img src="${safeText(l.image)}" alt="Illustration de ${safeText(l.title)}" style="width:100%;max-height:210px;object-fit:cover;border-radius:14px;margin-top:8px">`:''}${cultureButtons()}<div class="source">Source : ${l.sourceUrl?`<a href="${safeText(l.sourceUrl)}" target="_blank" rel="noopener">Wikipédia · consulter l’article ↗</a>`:'Bibliothèque de secours intégrée'}</div></div>`;
+ updateCultureProgress();
+}
+function learnMore(){
+ const l=lessonToday(),id=l.id||l.title;
+ if(!state.learned.includes(id))state.learned.push(id);
+ if(!state.learnedLessons.some(x=>(x.id||x.title)===id))state.learnedLessons.push(l);
+ save();
+ document.getElementById('cultureCard').innerHTML=`<div class="panel"><span class="pill">${safeText(l.field||'Culture générale')}</span><h2>${safeText(l.title)}</h2><div class="articlebody">${String(l.long||l.short).split(/\n\n|(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ])/).map(p=>'<p>'+safeText(p)+'</p>').join('')}</div><div class="notice">Cette fiche est une synthèse introductive. Consulte la source pour approfondir et vérifier les détails.</div><div class="source">Source : ${l.sourceUrl?`<a href="${safeText(l.sourceUrl)}" target="_blank" rel="noopener">Article Wikipédia ↗</a>`:'Bibliothèque de secours intégrée'}</div><div class="actions"><button class="secondary" onclick="renderCulture()">Retour</button><button class="primary" onclick="nextCulture()">Info suivante →</button></div></div>`;
+ updateCultureProgress();
+}
+async function fetchRandomCultureLesson(){
+ const seen=new Set(state.cultureSeen||[]);
+ for(let attempt=0;attempt<9;attempt++){
+  const response=await fetch('https://fr.wikipedia.org/api/rest_v1/page/random/summary',{headers:{'accept':'application/json'},cache:'no-store'});
+  if(!response.ok)throw new Error('Source de connaissances indisponible');
+  const data=await response.json();
+  const extract=String(data.extract||'').trim();
+  const title=String(data.title||'').trim();
+  if(!title||extract.length<350||data.type==='disambiguation'||seen.has(String(data.pageid)))continue;
+  const parts=extract.split(/(?<=[.!?])\s+/);
+  const short=parts.slice(0,2).join(' ').slice(0,330);
+  return {id:'wiki:'+data.pageid,title,field:data.description||'Culture générale',short:short||extract.slice(0,260),long:extract,sourceUrl:data.content_urls?.desktop?.page||('https://fr.wikipedia.org/wiki/'+encodeURIComponent(title.replace(/ /g,'_'))),image:data.thumbnail?.source||null,question:`Quel sujet est présenté dans cette fiche ?`,answers:[],correct:0,explain:`La fiche portait sur « ${title} ». Relis son introduction pour en retenir l’idée principale.`};
+ }
+ throw new Error('Aucun nouvel article adapté trouvé pour le moment');
+}
+async function nextCulture(){
+ if(cultureLoading)return;
+ cultureLoading=true;renderCulture();
+ try{
+  const next=await fetchRandomCultureLesson();
+  state.cultureSeen.push(next.id.replace('wiki:',''));
+  if(state.cultureSeen.length>500)state.cultureSeen=state.cultureSeen.slice(-500);
+  currentCultureLesson=next;state.currentCulture=next;state.cultureDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());save();
+ }catch(error){
+  currentLessonIndex=(currentLessonIndex+1)%cultureLessons.length;
+  currentCultureLesson=cultureLessons[currentLessonIndex];
+  state.lessonIndex=currentLessonIndex;save();
+  document.getElementById('cultureCard').innerHTML=`<div class="notice">La source en ligne ne répond pas pour le moment. Voici une fiche de secours ; réessaie un peu plus tard pour obtenir un nouveau sujet.</div>`;
+ }
+ cultureLoading=false;renderCulture();
+}
+async function refreshCultureForDay(){
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ if(state.cultureDay===today&&state.currentCulture)return;
+ await nextCulture();
+}
+let quizItems=[],quizIndex=0,quizScore=0,chosen=-1;
+function makeFactQuestions(lesson){
+ const text=String(lesson.long||lesson.short||'');
+ const sentences=text.match(/[^.!?]+[.!?]+/g)||[];
+ const facts=[];
+ for(const sentenceRaw of sentences){
+  const sentence=sentenceRaw.trim();
+  // Build precise cloze questions only from explicit numeric facts in the source text.
+  const matches=[...sentence.matchAll(/\b(\d{1,4}(?:[.,]\d+)?\s?(?:av\. J\.-C\.|ap\. J\.-C\.|%|ans?|siècles?|millions?|milliards?|kilomètres?|mètres?|km|°C)?)\b/gi)];
+  for(const match of matches){
+   const value=match[1].trim();
+   if(value.length<2)continue;
+   const numericValues=[...text.matchAll(/\b\d{1,4}(?:[.,]\d+)?\s?(?:av\. J\.-C\.|ap\. J\.-C\.|%|ans?|siècles?|millions?|milliards?|kilomètres?|mètres?|km|°C)?\b/gi)].map(x=>x[0].trim()).filter(x=>x!==value);
+   const distractors=[...new Set(numericValues)].slice(0,12);
+   if(distractors.length<3)continue;
+   const answers=[value,...distractors.sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);
+   const correct=answers.indexOf(value);
+   facts.push({field:lesson.field||'Culture générale',question:`Selon la fiche « ${lesson.title} », quelle valeur complète correctement cette affirmation ?\n\n${sentence.replace(value,'_____')}`,answers,correct,explain:`La fiche indique : « ${sentence} »`,sourceUrl:lesson.sourceUrl});
+   break;
+  }
+  if(facts.length>=3)break;
+ }
+ return facts;
+}
+function startQuiz(){
+ const pool=state.learnedLessons.length?state.learnedLessons:cultureLessons.filter(l=>state.learned.includes(l.id||l.title));
+ const area=document.getElementById('quizArea');
+ if(!pool.length){area.innerHTML='<div class="panel"><b>Ta bibliothèque est encore vide.</b><p>Ouvre « Apprendre plus » sur une notion pour l’ajouter à ta bibliothèque et la retrouver dans les quiz.</p></div>';return}
+ const questions=[];
+ for(const lesson of pool){
+  if(Array.isArray(lesson.answers)&&lesson.answers.length>=3&&lesson.question){
+   questions.push({field:lesson.field||'Culture générale',question:lesson.question,answers:lesson.answers,correct:lesson.correct,explain:lesson.explain||'Réponse issue de la fiche étudiée.',sourceUrl:lesson.sourceUrl});
+  }else{
+   questions.push(...makeFactQuestions(lesson));
+  }
+ }
+ quizItems=questions.sort(()=>Math.random()-.5);
+ if(!quizItems.length){area.innerHTML='<div class="panel"><b>Pas encore assez de faits précis pour construire un QCM fiable.</b><p>Cette fiche ne contient pas suffisamment de dates ou de valeurs explicites pour créer des questions difficiles sans inventer de réponses. Essaie une autre notion ou consulte la source pour approfondir.</p><button class="primary" onclick="showPage(\'culture\')">Retour à Culture G</button></div>';return}
+ quizIndex=0;quizScore=0;renderQuestion();
+}
+function renderQuestion(){
+ const area=document.getElementById('quizArea');
+ if(quizIndex>=quizItems.length){
+  state.scores.push({date:new Date().toISOString(),score:quizScore,total:quizItems.length});save();
+  area.innerHTML=`<div class="panel"><span class="pill">QUIZ TERMINÉ</span><h2>${quizScore}/${quizItems.length} bonnes réponses</h2><p>Ta progression est conservée sur cet appareil.</p><button class="primary" onclick="startQuiz()">Recommencer</button></div>`;return;
+ }
+ const q=quizItems[quizIndex];chosen=-1;
+ area.innerHTML=`<div class="panel"><div class="smallmuted">QUESTION ${quizIndex+1} / ${quizItems.length} · ${safeText(q.field)}</div><div class="question">${safeText(q.question)}</div><div id="answers">${q.answers.map((a,i)=>`<button class="answer" onclick="chooseAnswer(${i})">${String.fromCharCode(65+i)}. ${safeText(a)}</button>`).join('')}</div><div id="feedback"></div><button class="primary hidden" id="nextQ" onclick="quizIndex++;renderQuestion()">Continuer</button></div>`;
+}
+function chooseAnswer(i){
+ if(chosen!==-1)return;chosen=i;const q=quizItems[quizIndex];if(i===q.correct)quizScore++;
+ document.querySelectorAll('.answer').forEach((b,j)=>{if(j===q.correct)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});
+ document.getElementById('feedback').innerHTML=`<p class="smallmuted">${safeText(q.explain)}</p>${q.sourceUrl?`<p class="smallmuted"><a href="${safeText(q.sourceUrl)}" target="_blank" rel="noopener">Consulter la source ↗</a></p>`:''}`;document.getElementById('nextQ').classList.remove('hidden');
+}
+function resetData(){
+ if(confirm('Effacer tes préférences et ta progression en culture générale ?')){
+  localStorage.removeItem('lebrief-state');state=JSON.parse(JSON.stringify(defaultState));currentLessonIndex=0;activeCat='Tout';applyTheme();renderSettings();renderCats();renderStories();renderCulture();document.getElementById('quizArea').innerHTML='';
+ }
+}
+
+// Compte à rebours vers 07:00, heure de Paris. Le fuseau gère l'heure d'été/hiver.
+function parisParts(date){
+ const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(date);
+ return Object.fromEntries(parts.filter(p=>p.type!=='literal').map(p=>[p.type,Number(p.value)]));
+}
+function parisTarget(now){
+ const p=parisParts(now),wallNow=Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second);
+ let wallTarget=Date.UTC(p.year,p.month-1,p.day,7,0,0);
+ if(wallNow>=wallTarget)wallTarget+=86400000;
+ const guess=new Date(wallTarget),q=parisParts(guess);
+ const represented=Date.UTC(q.year,q.month-1,q.day,q.hour,q.minute,q.second);
+ return new Date(wallTarget-(represented-guess.getTime()));
+}
+function updateCountdown(){
+ const now=new Date(),target=parisTarget(now),seconds=Math.max(0,Math.floor((target-now)/1000));
+ const h=Math.floor(seconds/3600),m=Math.floor(seconds%3600/60),s=seconds%60;
+ document.getElementById('countdown').textContent=String(h).padStart(2,'0')+' h '+String(m).padStart(2,'0')+' min '+String(s).padStart(2,'0')+' s';
+}
+applyTheme();renderCats();renderStories();renderCulture();refreshCultureForDay();loadNews();updateCountdown();setInterval(updateCountdown,1000);
+</script>
+</body></html>
