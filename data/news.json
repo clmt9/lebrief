@@ -1,1 +1,9 @@
-
+{
+  "generatedAt": null,
+  "timezone": "Europe/Paris",
+  "articleCount": 0,
+  "sourcesChecked": 0,
+  "sourcesWithErrors": 0,
+  "freshnessWindowHours": 36,
+  "articles": []
+}
