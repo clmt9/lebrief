@@ -1,11 +1,297 @@
 {
-  "generatedAt": "2026-12-25T08:07:23.553236Z",
+  "generatedAt": "2026-12-25T12:12:54.682996Z",
   "timezone": "Europe/Paris",
   "articleCount": 64,
   "sourcesChecked": 12,
   "sourcesWithErrors": 0,
   "freshnessWindowHours": 36,
   "articles": [
+    {
+      "category": "Politique",
+      "title": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+      "summary": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse vendredi.",
+      "detail": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse vendredi.",
+      "publishedAt": "2026-12-25T12:04:41Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+      "summary": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
+      "detail": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
+      "publishedAt": "2026-12-25T11:57:53Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+      "summary": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+      "detail": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+      "publishedAt": "2026-12-25T11:51:38Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+      "summary": "Sur la place Saint-Pierre à Rome, le pape a eu une pensée pour les victimes de plusieurs conflits dans le monde.",
+      "detail": "Sur la place Saint-Pierre à Rome, le pape a eu une pensée pour les victimes de plusieurs conflits dans le monde.",
+      "publishedAt": "2026-12-25T11:35:46Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+      "summary": "De fortes chutes de neige se sont abattues sur le Nord-Ouest, tandis que des pluies torrentielles sont tombées dans l'est des Etats-Unis.",
+      "detail": "De fortes chutes de neige se sont abattues sur le Nord-Ouest, tandis que des pluies torrentielles sont tombées dans l'est des Etats-Unis.",
+      "publishedAt": "2026-12-25T11:23:38Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
+      "summary": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
+      "detail": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
+      "publishedAt": "2026-12-25T11:20:55Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "\"Les gens ont peur de venir\" : à Bethléem, la messe de Noël reste fortement marquée par la guerre",
+      "summary": "Les pèlerins étrangers se font rares dans la ville où Jésus serait né, selon la tradition chrétienne. Le sujet de la guerre est au cœur de l'homélie prononcée par le patriarche latin de Jérusalem, devant une majorité de Palestiniens.",
+      "detail": "Les pèlerins étrangers se font rares dans la ville où Jésus serait né, selon la tradition chrétienne. Le sujet de la guerre est au cœur de l'homélie prononcée par le patriarche latin de Jérusalem, devant une majorité de Palestiniens.",
+      "publishedAt": "2026-12-25T11:18:16Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/reportage-les-gens-ont-peur-de-venir-a-bethleem-la-messe-de-noel-reste-fortement-marquee-par-la-guerre_8344115.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
+      "summary": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
+      "detail": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
+      "publishedAt": "2026-12-25T11:16:33Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux",
+      "summary": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
+      "detail": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
+      "publishedAt": "2026-12-25T11:03:19Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "France",
+      "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+      "summary": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
+      "detail": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
+      "publishedAt": "2026-12-25T10:56:03Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées",
+      "summary": "Parmi les cinq personnes interpellées, quatre ont été mises en examen et placées en détention provisoire, elles sont poursuivies pour \"proxénétisme aggravé\", \"blanchiment\", \"détention d'armes\" et \"participation à une association de malfaiteurs\".",
+      "detail": "Parmi les cinq personnes interpellées, quatre ont été mises en examen et placées en détention provisoire, elles sont poursuivies pour \"proxénétisme aggravé\", \"blanchiment\", \"détention d'armes\" et \"participation à une association de malfaiteurs\".",
+      "publishedAt": "2026-12-25T10:46:25Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
+      "summary": "La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.",
+      "detail": "La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.",
+      "publishedAt": "2026-12-25T10:46:25Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sport",
+      "title": "\"Personne ne peut l'arrêter\" : à la NBA, le basketteur français Victor Wembanyama continue de battre des records",
+      "summary": "Si les Spurs de San Antonio mené par Victor Wembanyama n'ont pas remporté la finale de la NBA Cup, le joueur français impressionne par ses performances.",
+      "detail": "Si les Spurs de San Antonio mené par Victor Wembanyama n'ont pas remporté la finale de la NBA Cup, le joueur français impressionne par ses performances.",
+      "publishedAt": "2026-12-25T10:37:36Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a-t-elle autant la cote ?",
+      "summary": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par le format sériel.",
+      "detail": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par le format sériel.",
+      "publishedAt": "2026-12-25T10:36:59Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+      "summary": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès demandent une enquête.",
+      "detail": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès demandent une enquête.",
+      "publishedAt": "2026-12-25T10:35:43Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "France",
+      "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
+      "summary": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
+      "detail": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
+      "publishedAt": "2026-12-25T10:29:43Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "summary": "Faute d'entretien et de réseaux adéquats, les voies d'évacuation des eaux de la capitale de la RDC, Kinshasa, sont généralement bouchées par des immondices.",
+      "detail": "Faute d'entretien et de réseaux adéquats, les voies d'évacuation des eaux de la capitale de la RDC, Kinshasa, sont généralement bouchées par des immondices.",
+      "publishedAt": "2026-12-25T10:24:52Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville",
+      "summary": "Depuis fin novembre, plus d’une dizaine de localités situées dans la plaine de la Ruzizi ont échappé au contrôle de l’armée de République démocratique du Congo. Les insurgés, soutenus par le Rwanda, combattent désormais à une vingtaine de kilomètres de la capitale du Sud-Kivu.",
+      "detail": "Depuis fin novembre, plus d’une dizaine de localités situées dans la plaine de la Ruzizi ont échappé au contrôle de l’armée de République démocratique du Congo. Les insurgés, soutenus par le Rwanda, combattent désormais à une vingtaine de kilomètres de la capitale du Sud-Kivu.",
+      "publishedAt": "2026-12-25T10:15:10Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Un tour du monde en images des célébrations de Noël",
+      "summary": "De Bethleem, en Cisjordanie occupée, à Lviv (Ukraine), en passant par La Guaira (Venezuela), des chrétiens se sont rassemblés partout dans le monde, jeudi 24 décembre, pour célébrer Noël.",
+      "detail": "De Bethleem, en Cisjordanie occupée, à Lviv (Ukraine), en passant par La Guaira (Venezuela), des chrétiens se sont rassemblés partout dans le monde, jeudi 24 décembre, pour célébrer Noël.",
+      "publishedAt": "2026-12-25T10:13:32Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "En Guadeloupe, un homme de 29 ans tué par des gendarmes lors d'une tentative de braquage",
+      "summary": "Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.",
+      "detail": "Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.",
+      "publishedAt": "2026-12-25T09:38:42Z",
+      "source": "Franceinfo",
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/sainte-rose-un-homme-de-29-ans-tue-par-des-gendarmes-lors-d-une-tentative-de-braquage-1770524.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
+      "summary": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue Vincent Chabault dans une tribune au « Monde ».",
+      "detail": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue Vincent Chabault dans une tribune au « Monde ».",
+      "publishedAt": "2026-12-25T09:30:06Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
+      "summary": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
+      "detail": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
+      "publishedAt": "2026-12-25T09:00:15Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
+      "summary": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années.",
+      "detail": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années.",
+      "publishedAt": "2026-12-25T09:00:11Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
+      "summary": "Un gros changement se profile pour les propriétaires d'ici quelques jours en France avec l'entrée en vigueur de la nouvelle taxe unique sur les logements vacants au 1er janvier.",
+      "detail": "Un gros changement se profile pour les propriétaires d'ici quelques jours en France avec l'entrée en vigueur de la nouvelle taxe unique sur les logements vacants au 1er janvier.",
+      "publishedAt": "2026-12-25T08:59:11Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+      "summary": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+      "detail": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+      "publishedAt": "2026-12-25T08:43:52Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+      "summary": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
+      "detail": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
+      "publishedAt": "2026-12-25T08:25:58Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
     {
       "category": "Culture",
       "title": "« Las Vegas en pleine Alsace ! » : le Royal Palace de Kirrwiller, quarante-six ans de cabaret et une volonté de rivaliser avec le Moulin-Rouge",
@@ -18,7 +304,7 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Sciences & tech",
+      "category": "Politique",
       "title": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
       "summary": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
       "detail": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
@@ -40,28 +326,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "France",
-      "title": "Jusqu'à 23 °C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
-      "summary": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
-      "detail": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
-      "publishedAt": "2026-12-25T07:57:43Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
-      "summary": "Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la région de Toro, un programme de distribution d’œufs lyophilisés.",
-      "detail": "Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la région de Toro, un programme de distribution d’œufs lyophilisés.",
-      "publishedAt": "2026-12-25T07:30:05Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Économie",
       "title": "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant",
       "summary": "Certains auront peut-être trouvé au pied du sapin des billets d'entrée pour aller voir Mickey ou Astérix. L'attractivité des parcs d'attractions ne faiblit pas. Au contraire.",
@@ -73,13 +337,13 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Réveillon de Noël : des maraudes et repas partagés pour rompre l’isolement",
-      "summary": "Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité retrouvé.",
-      "detail": "Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité retrouvé.",
-      "publishedAt": "2026-12-25T07:25:52Z",
+      "category": "France",
+      "title": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
+      "summary": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
+      "detail": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
+      "publishedAt": "2026-12-25T07:08:50Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-des-maraudes-et-repas-partages-pour-rompre-l-isolement_8344034.html#xtor=RSS-3-[lestitres]",
+      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -95,28 +359,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
-      "summary": "Le ministère des Affaires étrangères de Cuba a réagi immédiatement en dénonçant \"une action\" répondant \"à une soumission totale à la politique américaine\".",
-      "detail": "Le ministère des Affaires étrangères de Cuba a réagi immédiatement en dénonçant \"une action\" répondant \"à une soumission totale à la politique américaine\".",
-      "publishedAt": "2026-12-25T07:05:48Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-      "summary": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
-      "detail": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
-      "publishedAt": "2026-12-25T07:00:04Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Sport",
       "title": "Campus américains, l'eldorado des athlètes français",
       "summary": "Pour les athlètes de haut niveau, le rêve américain demeure. Infrastructures de pointe, bourses universitaires et encadrement professionnel : les États-Unis continuent d'attirer de nombreux sportifs français et internationaux venus préparer les grandes échéances mondiales et olympiques.",
@@ -124,17 +366,6 @@
       "publishedAt": "2026-12-25T07:00:02Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/sports/campus-americains-l-eldorado-des-athletes-francais_8319981.html#xtor=RSS-3-%5Bsports%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
-      "summary": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
-      "detail": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
-      "publishedAt": "2026-12-25T06:42:14Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -157,6 +388,17 @@
       "publishedAt": "2026-12-25T06:09:57Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
+      "summary": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques.",
+      "detail": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques.",
+      "publishedAt": "2026-12-25T06:08:38Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -238,28 +480,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Lisieux : une manifestation contre le racisme organisée le 7 janvier après la plainte d'une famille contre un automobiliste",
-      "summary": "Une manifestation contre le racisme est prévue le 7 janvier à Lisieux (Calvados), après qu'un automobiliste a été mis en cause pour avoir tenté de renverser trois enfants et proféré des insultes racistes. Le suspect, âgé de 33 ans, doit être jugé en février.",
-      "detail": "Une manifestation contre le racisme est prévue le 7 janvier à Lisieux (Calvados), après qu'un automobiliste a été mis en cause pour avoir tenté de renverser trois enfants et proféré des insultes racistes. Le suspect, âgé de 33 ans, doit être jugé en février.",
-      "publishedAt": "2026-12-25T05:52:49Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "summary": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés, et 12 personnes sont portées disparues, selon les autorités.",
-      "detail": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés, et 12 personnes sont portées disparues, selon les autorités.",
-      "publishedAt": "2026-12-25T05:33:09Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Faits divers",
       "title": "Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal",
       "summary": "Cette coupe emblématique du mouvement Félibrige fondé par le poète Frédéric Mistral, a été cassée et dérobée début décembre, suscitant un vif émoi dans le sud de la France.",
@@ -304,17 +524,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
-      "summary": "Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’une actualité sous haute tension. Il témoigne de son travail, alors qu’Israël tourne la page de Benyamin Nétanyahou.",
-      "detail": "Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’une actualité sous haute tension. Il témoigne de son travail, alors qu’Israël tourne la page de Benyamin Nétanyahou.",
-      "publishedAt": "2026-12-25T05:00:08Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Culture",
       "title": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
       "summary": "Les 250 œuvres de l’exposition – peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture – témoignent de l’effervescence artistique qui anima la capitale belge à l’aube du XXᵉ siècle.",
@@ -337,17 +546,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Sciences & tech",
-      "title": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
-      "summary": "Médecins sans frontières dénonce les violences ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.",
-      "detail": "Médecins sans frontières dénonce les violences ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.",
-      "publishedAt": "2026-12-25T02:21:54Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Faits divers",
       "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
       "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur compte tenu de conditions météorologiques encore instables.",
@@ -360,23 +558,23 @@
     },
     {
       "category": "Politique",
-      "title": "Guerre en Ukraine : un Noël particulier sur le front",
-      "summary": "Depuis mercredi 23 décembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particulièrement fragile. Cette trêve fait, au moins, du bien au moral des troupes.",
-      "detail": "Depuis mercredi 23 décembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particulièrement fragile. Cette trêve fait, au moins, du bien au moral des troupes.",
-      "publishedAt": "2026-12-24T21:29:23Z",
+      "title": "Aux États-Unis, une tempête gâche la fête",
+      "summary": "Depuis plusieurs jours, le nord des États-Unis est touché par une tempête de neige. En pleines fêtes de Noël, le blizzard affecte particulièrement les trafics routier et aérien.",
+      "detail": "Depuis plusieurs jours, le nord des États-Unis est touché par une tempête de neige. En pleines fêtes de Noël, le blizzard affecte particulièrement les trafics routier et aérien.",
+      "publishedAt": "2026-12-24T22:00:49Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-[lestitres]",
+      "url": "https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
-      "summary": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
-      "detail": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
-      "publishedAt": "2026-12-24T21:09:06Z",
+      "category": "Faits divers",
+      "title": "\"J'ai hâte d'être l'année prochaine\" : au Porge, un réveillon au goût amer pour les sinistrés",
+      "summary": "Comment fêter Noël quand on a tout perdu ? Les habitants du Porge, en Gironde, ont vu leurs maisons partir en fumée cet été dans l’un des pires incendies de l'histoire du pays. Un formidable élan de solidarité tente de leur redonner le sourire, alors que certains passent les fêtes dans un mobile home.",
+      "detail": "Comment fêter Noël quand on a tout perdu ? Les habitants du Porge, en Gironde, ont vu leurs maisons partir en fumée cet été dans l’un des pires incendies de l'histoire du pays. Un formidable élan de solidarité tente de leur redonner le sourire, alors que certains passent les fêtes dans un mobile home.",
+      "publishedAt": "2026-12-24T21:01:45Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/incendies-en-gironde/j-ai-hate-d-etre-l-annee-prochaine-au-porge-un-reveillon-au-gout-amer-pour-les-sinistres_8343443.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -392,120 +590,21 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "France",
-      "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
-      "summary": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
-      "detail": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
-      "publishedAt": "2026-12-24T20:12:23Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
-      "summary": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité, où, selon la tradition, Jésus est né.",
-      "detail": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité, où, selon la tradition, Jésus est né.",
-      "publishedAt": "2026-12-24T20:03:39Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
-      "summary": "Un homme s'en est pris aux deux bébés de son ancienne compagne après de longs mois d’absence, selon une source proche de l'enquête à franceinfo. Il a été interpellé sur place après avoir été roué de coups.",
-      "detail": "Un homme s'en est pris aux deux bébés de son ancienne compagne après de longs mois d’absence, selon une source proche de l'enquête à franceinfo. Il a été interpellé sur place après avoir été roué de coups.",
-      "publishedAt": "2026-12-24T19:53:11Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
-      "summary": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un accord a été trouvé avec le laboratoire qui commercialise le traitement.",
-      "detail": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un accord a été trouvé avec le laboratoire qui commercialise le traitement.",
-      "publishedAt": "2026-12-24T19:41:16Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Donald Trump dit qu’il décidera au cours des « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
-      "summary": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus rapidement ».",
-      "detail": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus rapidement ».",
-      "publishedAt": "2026-12-24T19:39:04Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-      "summary": "Depuis la capture du président vénézuélien Nicolas Maduro, début 2026, Washington n'a cessé d'accentuer la pression sur La Havane.",
-      "detail": "Depuis la capture du président vénézuélien Nicolas Maduro, début 2026, Washington n'a cessé d'accentuer la pression sur La Havane.",
-      "publishedAt": "2026-12-24T19:34:52Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "France",
+      "category": "Économie",
       "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
       "summary": "Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce.",
       "detail": "Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce.",
       "publishedAt": "2026-12-24T19:19:04Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
-      "summary": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs du ministère de l’intérieur.",
-      "detail": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs du ministère de l’intérieur.",
-      "publishedAt": "2026-12-24T18:58:46Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants",
-      "summary": "Le trentenaire, \"sans antécédents judiciaires\", est aussi suspecté d'avoir proféré des menaces de mort racistes sur un couple le 17 novembre.",
-      "detail": "Le trentenaire, \"sans antécédents judiciaires\", est aussi suspecté d'avoir proféré des menaces de mort racistes sur un couple le 17 novembre.",
-      "publishedAt": "2026-12-24T18:51:15Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-      "summary": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
-      "detail": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
-      "publishedAt": "2026-12-24T18:29:28Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+      "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
       "category": "Sciences & tech",
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-      "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
-      "detail": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
+      "detail": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
       "publishedAt": "2026-12-24T18:00:09Z",
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
@@ -524,50 +623,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Politique",
-      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
-      "summary": "L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin ».",
-      "detail": "L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin ».",
-      "publishedAt": "2026-12-24T17:26:52Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
-      "summary": "Aux États-Unis, Noël sera mouvementé cette année : une puissante tempête traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette période particulièrement chargée dans les aéroports.",
-      "detail": "Aux États-Unis, Noël sera mouvementé cette année : une puissante tempête traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette période particulièrement chargée dans les aéroports.",
-      "publishedAt": "2026-12-24T17:22:24Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
-      "summary": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
-      "detail": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
-      "publishedAt": "2026-12-24T17:21:45Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "Avec Noël, les casiers automatiques débordent de colis",
-      "summary": "Alors qu'il ne reste que quelques heures pour récupérer les cadeaux de Noël, nombreux seront livrés dans des lockers, des casiers automatiques ouverts jour et nuit. Beaucoup arrivent à saturation.",
-      "detail": "Alors qu'il ne reste que quelques heures pour récupérer les cadeaux de Noël, nombreux seront livrés dans des lockers, des casiers automatiques ouverts jour et nuit. Beaucoup arrivent à saturation.",
-      "publishedAt": "2026-12-24T17:14:05Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Sport",
       "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
       "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans une tribune au « Monde ».",
@@ -575,28 +630,6 @@
       "publishedAt": "2026-12-24T17:00:09Z",
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "Réveillon de Noël : les supermarchés pris d'assaut pour les courses de dernière minute",
-      "summary": "Pour votre repas de Noël du 24 décembre, il vous manque encore le pain, les huîtres ou la bûche ? Aujourd'hui, beaucoup de supermarchés ferment plus tôt. Ce midi, c'était donc la course dans les rayons. Reportage à Chambourcy, dans les Yvelines.",
-      "detail": "Pour votre repas de Noël du 24 décembre, il vous manque encore le pain, les huîtres ou la bûche ? Aujourd'hui, beaucoup de supermarchés ferment plus tôt. Ce midi, c'était donc la course dans les rayons. Reportage à Chambourcy, dans les Yvelines.",
-      "publishedAt": "2026-12-24T16:47:59Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reveillon-de-noel-les-supermarches-pris-d-assaut-pour-les-courses-de-derniere-minute_8342990.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "« Emily in Paris », saison 6, sur Netflix : cap sur Mykonos pour une conclusion sans audace de l’aventure",
-      "summary": "Le showrunneur Darren Star propulse son héroïne dans les Cyclades pour une dernière saison aux atours de spot publicitaire, dont nous n’avons pu voir que les deux premiers épisodes.",
-      "detail": "Le showrunneur Darren Star propulse son héroïne dans les Cyclades pour une dernière saison aux atours de spot publicitaire, dont nous n’avons pu voir que les deux premiers épisodes.",
-      "publishedAt": "2026-12-24T16:30:00Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/24/emily-in-paris-saison-6-sur-netflix-cap-sur-mykonos-pour-une-conclusion-sans-audace-de-l-aventure_6825112_3246.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -619,17 +652,6 @@
       "publishedAt": "2026-12-24T16:08:00Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "Les 32 meilleurs albums de 2026 : découvrez la playlist musique du « Monde »",
-      "summary": "Fontaines D.C., La Rumeur, Aude Extrémo, Justice, Dominique A, Gorillaz, Haruomi Hosono, Paul McCartney… Voici les disques favoris des critiques de musique du « Monde » pour l’année écoulée, à écouter sur les plateformes de streaming.",
-      "detail": "Fontaines D.C., La Rumeur, Aude Extrémo, Justice, Dominique A, Gorillaz, Haruomi Hosono, Paul McCartney… Voici les disques favoris des critiques de musique du « Monde » pour l’année écoulée, à écouter sur les plateformes de streaming.",
-      "publishedAt": "2026-12-24T16:00:07Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/24/les-32-meilleurs-albums-de-2026-decouvrez-la-playlist-musique-du-monde_6825106_3246.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -667,17 +689,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Économie",
-      "title": "\"L'espoir, c'est que ces vitroplants arrivent à survivre\" : en Guadeloupe, il se bat pour sauver la banane française",
-      "summary": "En Guadeloupe, entre le réchauffement climatique et les maladies, les producteurs de bananes s'adaptent. L'un d'eux mise sur des plants plus résistants, créés en laboratoire.",
-      "detail": "En Guadeloupe, entre le réchauffement climatique et les maladies, les producteurs de bananes s'adaptent. L'un d'eux mise sur des plants plus résistants, créés en laboratoire.",
-      "publishedAt": "2026-12-24T15:16:59Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/l-espoir-c-est-que-ces-vitroplants-arrivent-a-survivre-en-guadeloupe-il-se-bat-pour-sauver-la-banane-francaise_8343059.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Sport",
       "title": "A Berlin, un stade de foot se transforme depuis 24 ans en chorale géante pour Noël",
       "summary": "La demande pour participer à ces rassemblements est telle qu'il faut tirer au sort parmi les supporters. \"Mon bon sapin\" et \"Petit flocon de neige\" remplacent, le temps d'une trêve, les slogans souvent plus guerriers des tribunes.",
@@ -685,17 +696,6 @@
       "publishedAt": "2026-12-24T13:38:23Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-berlin-un-stade-de-foot-se-transforme-depuis-24-ans-en-chorale-geante-pour-noel_8342849.html#xtor=RSS-3-%5Bsports%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sport",
-      "title": "L'OM, Rennes, Lens et le Paris FC demandent un nouvel examen des offres dans l'attribution des droits TV de la Ligue 1",
-      "summary": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-      "detail": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-      "publishedAt": "2026-12-24T13:21:55Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-rennes-lens-et-le-paris-fc-demandent-un-reexamen-des-offres-dans-l-attribution-des-droits-tv-de-la-ligue-1_8342894.html#xtor=RSS-3-%5Bsports%5D",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
