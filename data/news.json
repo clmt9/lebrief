@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:57:00.049276Z",
+  "generatedAt": "2026-12-26T10:28:58.631328Z",
   "timezone": "Europe/Paris",
   "articleCount": 64,
   "sourcesChecked": 12,
@@ -8,12 +8,452 @@
   "articles": [
     {
       "category": "Monde",
-      "title": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
-      "summary": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
-      "detail": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
-      "publishedAt": "2026-12-25T22:12:25Z",
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
+      "detail": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
+      "publishedAt": "2026-12-26T10:23:07Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
+      "summary": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay (Eure), provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont toujours en urgence absolue.",
+      "detail": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay (Eure), provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont toujours en urgence absolue.",
+      "publishedAt": "2026-12-26T10:15:20Z",
+      "source": "Franceinfo",
+      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Après l’attentat de Trappes, le poison du racisme à Lisieux",
+      "summary": "L’agression de trois enfants noirs qui a eu lieu le 15 décembre dans une commune du Calvados est inquiétante. Ce racisme d’atmosphère devrait être dénoncé sans relâche. Il est pourtant entretenu par l’extrême droite au nom d’une lutte contre l’immigration agitée à tort et à travers.",
+      "detail": "L’agression de trois enfants noirs qui a eu lieu le 15 décembre dans une commune du Calvados est inquiétante. Ce racisme d’atmosphère devrait être dénoncé sans relâche. Il est pourtant entretenu par l’extrême droite au nom d’une lutte contre l’immigration agitée à tort et à travers.",
+      "publishedAt": "2026-12-26T10:00:08Z",
       "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes",
+      "summary": "Depuis la mi-décembre, les départements de la Savoie et des Hautes-Alpes ont mis en place des amendes pour les automobilistes sans équipements adaptés à la conduite hivernale en zone montagneuse. Depuis le vote de la loi montagne en 2021, il n'y avait pas eu de sanction.",
+      "detail": "Depuis la mi-décembre, les départements de la Savoie et des Hautes-Alpes ont mis en place des amendes pour les automobilistes sans équipements adaptés à la conduite hivernale en zone montagneuse. Depuis le vote de la loi montagne en 2021, il n'y avait pas eu de sanction.",
+      "publishedAt": "2026-12-26T09:46:17Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "LeBron James devient le premier père à jouer contre son fils en NBA lors de la victoire des Sixers contre les Lakers",
+      "summary": "Le joueur de 41 ans a passé plusieurs minutes sur le parquet face à son fils aîné, Bronny, vendredi.",
+      "detail": "Le joueur de 41 ans a passé plusieurs minutes sur le parquet face à son fils aîné, Bronny, vendredi.",
+      "publishedAt": "2026-12-26T09:41:07Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+      "summary": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
+      "detail": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
+      "publishedAt": "2026-12-26T09:36:09Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
+      "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.",
+      "detail": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.",
+      "publishedAt": "2026-12-26T09:32:41Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+      "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+      "detail": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+      "publishedAt": "2026-12-26T09:30:04Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sport",
+      "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
+      "summary": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
+      "detail": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
+      "publishedAt": "2026-12-26T09:30:04Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
+      "summary": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les agents virtuels pour manager sa vie personnelle et professionnelle comme une entreprise du CAC 40.",
+      "detail": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les agents virtuels pour manager sa vie personnelle et professionnelle comme une entreprise du CAC 40.",
+      "publishedAt": "2026-12-26T09:00:16Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+      "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
+      "detail": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
+      "publishedAt": "2026-12-26T09:00:14Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
+      "summary": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
+      "detail": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
+      "publishedAt": "2026-12-26T09:00:12Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "summary": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+      "detail": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+      "publishedAt": "2026-12-26T09:00:02Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "France",
+      "title": "Cela fait \"60 ans qu’il n'avait pas fait aussi chaud le jour de Noël\", note le météorologue Patrick Marlière",
+      "summary": "Les températures en moyenne sur le territoire étaient \"entre 5 et 7°C au-dessus des normales de saison\", explique sur franceinfo le météorologue, avec à certains endroits des températures déjà printanières, voire quasi estivales.",
+      "detail": "Les températures en moyenne sur le territoire étaient \"entre 5 et 7°C au-dessus des normales de saison\", explique sur franceinfo le météorologue, avec à certains endroits des températures déjà printanières, voire quasi estivales.",
+      "publishedAt": "2026-12-26T08:13:56Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/cela-fait-60-ans-qu-il-n-avait-pas-fait-aussi-chaud-le-jour-de-noel-note-le-meteorologue-patrick-marliere_8345018.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Un jour, une visite pour préparer le bac : décrypter Descartes et Platon au Musée des illusions",
+      "summary": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la philosophie.",
+      "detail": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la philosophie.",
+      "publishedAt": "2026-12-26T08:00:08Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/intimites/article/2026/12/26/un-jour-une-visite-pour-preparer-le-bac-decrypter-descartes-et-platon-au-musee-des-illusions_6825479_6190330.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Une carte détaillée et inédite de l'état de nos forêts anciennes produite par l'Inrae pour mieux appréhender les zones à protéger",
+      "summary": "Cette carte a été réalisée à partir de la première carte d’état-major datant de 1850. Elle apporte de nouveaux éléments pour la conservation de la nature et constitue un nouvel outil d’aide à la prise de décisions pour l'avenir de nos forêts.",
+      "detail": "Cette carte a été réalisée à partir de la première carte d’état-major datant de 1850. Elle apporte de nouveaux éléments pour la conservation de la nature et constitue un nouvel outil d’aide à la prise de décisions pour l'avenir de nos forêts.",
+      "publishedAt": "2026-12-26T07:54:02Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/une-carte-detaillee-et-inedite-de-l-etat-de-nos-forets-anciennes-produite-par-l-inrae-pour-mieux-apprehender-les-zones-a-proteger_8345006.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "Attention aux escrocs dans la seconde main par Internet",
+      "summary": "Vous êtes peut-être tenté de revendre vos cadeaux ou d’acheter sur la plateforme de seconde main Vinted ? Les arnaques se multiplient, il convient d'être vigilant.",
+      "detail": "Vous êtes peut-être tenté de revendre vos cadeaux ou d’acheter sur la plateforme de seconde main Vinted ? Les arnaques se multiplient, il convient d'être vigilant.",
+      "publishedAt": "2026-12-26T07:42:39Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/attention-aux-escrocs-dans-la-seconde-main-par-internet_8314302.html#xtor=RSS-3-%5Beconomie%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "Groupe WhatsApp en entreprise : une utilisation à double tranchant",
+      "summary": "WhatsApp est la messagerie instantanée la plus utilisée en France et son usage s'est naturellement répandu dans les collectifs de travail. Côté pile, c'est simple, rapide et efficace pour communiquer au sein d'un service ou entre collègues. Côté face, il y a certaines limites à ne pas dépasser.",
+      "detail": "WhatsApp est la messagerie instantanée la plus utilisée en France et son usage s'est naturellement répandu dans les collectifs de travail. Côté pile, c'est simple, rapide et efficace pour communiquer au sein d'un service ou entre collègues. Côté face, il y a certaines limites à ne pas dépasser.",
+      "publishedAt": "2026-12-26T07:41:54Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "Les carpes centenaires du Missouri",
+      "summary": "Des chercheurs du Minnesota viennent de s’apercevoir que certaines carpes qui nagent dans les cours d’eau d’aujourd’hui sont nées au XIXe siècle. Et plus elles vieillissent, plus elles sont en forme !",
+      "detail": "Des chercheurs du Minnesota viennent de s’apercevoir que certaines carpes qui nagent dans les cours d’eau d’aujourd’hui sont nées au XIXe siècle. Et plus elles vieillissent, plus elles sont en forme !",
+      "publishedAt": "2026-12-26T07:40:28Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/les-carpes-centenaires-du-missouri_8314308.html#xtor=RSS-3-%5Bsciences%5D",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+      "summary": "D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés.",
+      "detail": "D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés.",
+      "publishedAt": "2026-12-26T07:37:21Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
+      "summary": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
+      "detail": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
+      "publishedAt": "2026-12-26T07:34:40Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
+      "summary": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies.",
+      "detail": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies.",
+      "publishedAt": "2026-12-26T07:19:20Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Trois recettes pour recycler les restes de Noël",
+      "summary": "Que faire des morceaux de dinde ou de saumon que vos convives n’auront pas dégustés ? Deux chefs s’emparent de la question et nous livrent leurs solutions, aussi bonnes que réjouissantes.",
+      "detail": "Que faire des morceaux de dinde ou de saumon que vos convives n’auront pas dégustés ? Deux chefs s’emparent de la question et nous livrent leurs solutions, aussi bonnes que réjouissantes.",
+      "publishedAt": "2026-12-26T07:00:06Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/m-styles/article/2026/12/26/trois-recettes-pour-recycler-les-restes-de-noel_6825475_4497319.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
+      "summary": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
+      "detail": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
+      "publishedAt": "2026-12-26T06:56:42Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+      "summary": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie",
+      "detail": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie",
+      "publishedAt": "2026-12-26T06:52:51Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Sciences & tech",
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "summary": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+      "detail": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+      "publishedAt": "2026-12-26T06:41:17Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+      "summary": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
+      "detail": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
+      "publishedAt": "2026-12-26T06:16:54Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+      "summary": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front.",
+      "detail": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front.",
+      "publishedAt": "2026-12-26T06:01:23Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Politique",
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+      "detail": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+      "publishedAt": "2026-12-26T06:00:36Z",
+      "source": "Franceinfo",
+      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+      "summary": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
+      "detail": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
+      "publishedAt": "2026-12-26T05:25:57Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "summary": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques.",
+      "detail": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques.",
+      "publishedAt": "2026-12-26T05:01:00Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 26 décembre",
+      "summary": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, les photographies de Stephan Vanfleteren exposées à la galerie Rabouan Moussion à Paris, une rétrospective consacrée à Kwame Brathwaite à Gentilly et une nouvelle adresse Kartell à Lyon.",
+      "detail": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, les photographies de Stephan Vanfleteren exposées à la galerie Rabouan Moussion à Paris, une rétrospective consacrée à Kwame Brathwaite à Gentilly et une nouvelle adresse Kartell à Lyon.",
+      "publishedAt": "2026-12-26T05:00:49Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/m-styles/article/2026/12/26/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-26-decembre_6825472_4497319.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
+      "summary": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres.",
+      "detail": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres.",
+      "publishedAt": "2026-12-26T05:00:39Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "« Stephen King » : comment Guy Astic et Frank Lafond ont passé au crible tous les mondes du maître de l’horreur",
+      "summary": "Spécialistes de la littérature de genre et du cinéma, les auteurs dressent une cartographie monumentale de l’œuvre littéraire de l’écrivain états-unien – et de ses adaptations – dans la collection « La Totale » des Editions E/P/A.",
+      "detail": "Spécialistes de la littérature de genre et du cinéma, les auteurs dressent une cartographie monumentale de l’œuvre littéraire de l’écrivain états-unien – et de ses adaptations – dans la collection « La Totale » des Editions E/P/A.",
+      "publishedAt": "2026-12-26T05:00:28Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/livres/article/2026/12/26/stephen-king-comment-guy-astic-et-frank-lafond-ont-passe-au-crible-tous-les-mondes-du-maitre-de-l-horreur_6825468_3260.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Économie",
+      "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+      "summary": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi.",
+      "detail": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi.",
+      "publishedAt": "2026-12-26T05:00:22Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+      "summary": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
+      "detail": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
+      "publishedAt": "2026-12-26T05:00:21Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Faits divers",
+      "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
+      "summary": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
+      "detail": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
+      "publishedAt": "2026-12-26T05:00:08Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Monde",
+      "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas impunis.",
+      "detail": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas impunis.",
+      "publishedAt": "2026-12-26T05:00:08Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
+      "summary": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
+      "detail": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
+      "publishedAt": "2026-12-26T04:45:02Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Le succès de l’escapisme, ou comment la quête de distractions pour échapper au réel est devenue légitime",
+      "summary": "Faire des jeux de rôle, passer des heures à regarder une série, se plonger dans une saga ou encore s’adonner à un sport… Longtemps dévalorisés parce que relevant de la culture de masse, les loisirs qui favorisent l’immersion hors d’un quotidien pesant sont revalorisés par les auteurs de genres « escapistes », tout comme par le public.",
+      "detail": "Faire des jeux de rôle, passer des heures à regarder une série, se plonger dans une saga ou encore s’adonner à un sport… Longtemps dévalorisés parce que relevant de la culture de masse, les loisirs qui favorisent l’immersion hors d’un quotidien pesant sont revalorisés par les auteurs de genres « escapistes », tout comme par le public.",
+      "publishedAt": "2026-12-26T04:30:07Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-succes-de-l-escapisme-ou-comment-la-quete-de-distractions-pour-echapper-au-reel-est-devenue-legitime_6825460_3232.html",
+      "facts": [],
+      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
+    },
+    {
+      "category": "Culture",
+      "title": "Le top 5 des films préférés des critiques du « Monde » en 2026",
+      "summary": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
+      "detail": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
+      "publishedAt": "2026-12-26T03:30:13Z",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/26/le-top-5-des-films-preferes-des-critiques-du-monde-en-2026_6825394_3246.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -29,35 +469,13 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Faits divers",
-      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-      "summary": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur.",
-      "detail": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur.",
-      "publishedAt": "2026-12-25T21:11:26Z",
+      "category": "Sciences & tech",
+      "title": "\"On sait qu'il attend quelque part, et on sera là pour aller le trouver\" : de nouvelles recherches pour retrouver Luka Gaugein",
+      "summary": "Luka Gaugein, un jeune alsacien de 21 ans, a disparu à la sortie d'une boîte de nuit il y a près de deux semaines. Plongés dans l'angoisse de cette interminable attente, les proches du jeune homme se mobilisent pour poursuivre les recherches.",
+      "detail": "Luka Gaugein, un jeune alsacien de 21 ans, a disparu à la sortie d'une boîte de nuit il y a près de deux semaines. Plongés dans l'angoisse de cette interminable attente, les proches du jeune homme se mobilisent pour poursuivre les recherches.",
+      "publishedAt": "2026-12-25T21:05:12Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
-      "summary": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont en urgence absolue",
-      "detail": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont en urgence absolue",
-      "publishedAt": "2026-12-25T21:06:07Z",
-      "source": "Franceinfo",
-      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
-      "summary": "Le cessez-le-feu, ayant mené à une nette diminution des hostilités malgré des violations rapportées par les deux camps, s’est terminé vendredi à 22 h 01 (heure de Paris), selon les termes convenus par les belligérants. Deux autres courtes pauses dans les combats sont prévues pour le Nouvel An et pour le Noël orthodoxe, célébré le 7 janvier.",
-      "detail": "Le cessez-le-feu, ayant mené à une nette diminution des hostilités malgré des violations rapportées par les deux camps, s’est terminé vendredi à 22 h 01 (heure de Paris), selon les termes convenus par les belligérants. Deux autres courtes pauses dans les combats sont prévues pour le Nouvel An et pour le Noël orthodoxe, célébré le 7 janvier.",
-      "publishedAt": "2026-12-25T20:32:19Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html",
+      "url": "https://www.franceinfo.fr/faits-divers/on-sait-qu-il-attend-quelque-part-et-on-sera-la-pour-aller-le-trouver-de-nouvelles-recherches-pour-retrouver-luka-gaugein_8344655.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -84,39 +502,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Sciences & tech",
-      "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
-      "summary": "La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
-      "detail": "La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
-      "publishedAt": "2026-12-25T19:45:02Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
-      "summary": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.",
-      "detail": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.",
-      "publishedAt": "2026-12-25T19:10:56Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
-      "summary": "Ce changement de position au sommet de l'Etat intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ex-Premier ministre.",
-      "detail": "Ce changement de position au sommet de l'Etat intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ex-Premier ministre.",
-      "publishedAt": "2026-12-25T19:09:32Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Économie",
       "title": "Le loup d'Intermarché agace les éleveurs",
       "summary": "Le loup de la publicité d'Intermarché fait grincer des dents certains éleveurs. Ces derniers estiment que le spot de publicité donne une image trop sympathique de l'animal qui décime des troupeaux. Deux syndicats agricoles ont adressé une lettre ouverte à la direction du groupe.",
@@ -128,28 +513,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Économie",
-      "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-      "summary": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats.",
-      "detail": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats.",
-      "publishedAt": "2026-12-25T18:11:54Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Un homme d'une soixantaine d'années meurt après une avalanche alors qu'il pratiquait le ski de randonnée, seul, dans le massif de Belledonne",
-      "summary": "Le sexagénaire a été retrouvé dans la matinée de vendredi, en hypothermie, par les militaires du peloton de gendarmerie de haute montagne.",
-      "detail": "Le sexagénaire a été retrouvé dans la matinée de vendredi, en hypothermie, par les militaires du peloton de gendarmerie de haute montagne.",
-      "publishedAt": "2026-12-25T18:06:03Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-soixantaine-d-annees-meurt-apres-une-avalanche-alors-qu-il-pratiquait-le-ski-de-randonnee-seul-dans-le-massif-de-belledonne_8344580.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Culture",
       "title": "Trois livres de poche savoureux conseillés par François Angelier : Jean-Claude Ribaut, Yvan Amar et Lafcadio Hearn",
       "summary": "Le journal des lectures en poche du journaliste.",
@@ -157,17 +520,6 @@
       "publishedAt": "2026-12-25T18:00:09Z",
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/critique-litteraire/article/2026/12/25/trois-livres-de-poche-savoureux-conseilles-par-francois-angelier-jean-claude-ribaut-yvan-amar-et-lafcadio-hearn_6825298_5473203.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
-      "summary": "L’érosion du niveau de vie des Français nourrit une fracture sociale et territoriale qui mine la cohésion nationale, estime l’édile d’Eure-et-Loir dans une tribune au « Monde ». Pour l’enrayer, il propose des pistes de refondation de l’action publique.",
-      "detail": "L’érosion du niveau de vie des Français nourrit une fracture sociale et territoriale qui mine la cohésion nationale, estime l’édile d’Eure-et-Loir dans une tribune au « Monde ». Pour l’enrayer, il propose des pistes de refondation de l’action publique.",
-      "publishedAt": "2026-12-25T18:00:06Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -205,50 +557,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Faits divers",
-      "title": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
-      "summary": "Plus de 45 000 familles paraguayennes ont été touchées par ces très fortes pluies, qui ne vont pas cesser avant la fin de l'année.",
-      "detail": "Plus de 45 000 familles paraguayennes ont été touchées par ces très fortes pluies, qui ne vont pas cesser avant la fin de l'année.",
-      "publishedAt": "2026-12-25T17:23:47Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
-      "summary": "Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné d’être le commanditaire de trois attaques ayant fait deux morts.",
-      "detail": "Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné d’être le commanditaire de trois attaques ayant fait deux morts.",
-      "publishedAt": "2026-12-25T17:21:28Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "detail": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "publishedAt": "2026-12-25T17:20:17Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
-      "summary": "Le ministère de l’information pakistanais a sommé la chaîne de publier des excuses et de « corriger » les versions de sa couverture de cette attaque dans les soixante-douze heures, selon une lettre datée du 9 décembre.",
-      "detail": "Le ministère de l’information pakistanais a sommé la chaîne de publier des excuses et de « corriger » les versions de sa couverture de cette attaque dans les soixante-douze heures, selon une lettre datée du 9 décembre.",
-      "publishedAt": "2026-12-25T17:19:26Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Sport",
       "title": "\"Nous sommes dans un pays où l'on finit par légitimer les discours racistes\", regrette Lilian Thuram, présent à la \"Marche pour le vivre ensemble\"",
       "summary": "Pour l'ancien footballeur, si l'on ne fait pas \"attention\" \"à ne pas légitimer les discours racistes\" cela peut pousser \"certaines personnes à passer à l'acte\", à l'image de l'attentat raciste de Trappes où Pengo Bossio Wangi a perdu la vie le 23 octobre.",
@@ -260,7 +568,7 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Faits divers",
+      "category": "Culture",
       "title": "En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance",
       "summary": "Dans les années 1970, le photographe Douglas Corrance se lançait dans une série sur les petits bureaux de poste ruraux pour l’office de tourisme britannique. Témoignages d’un passé révolu, ses clichés avaient alors été réunis sur une affiche devenue aussitôt un best-seller accroché dans bon nombre de cuisines écossaises.",
       "detail": "Dans les années 1970, le photographe Douglas Corrance se lançait dans une série sur les petits bureaux de poste ruraux pour l’office de tourisme britannique. Témoignages d’un passé révolu, ses clichés avaient alors été réunis sur une affiche devenue aussitôt un best-seller accroché dans bon nombre de cuisines écossaises.",
@@ -271,35 +579,13 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Culture",
-      "title": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
-      "summary": "Chaque semaine, « L’Epoque » paie son coup. Connue pour son humour spontané et sarcastique sur les réseaux sociaux, la chroniqueuse de « Quotidien » jouera son seule-en-scène dans toute la France, dès janvier 2027.",
-      "detail": "Chaque semaine, « L’Epoque » paie son coup. Connue pour son humour spontané et sarcastique sur les réseaux sociaux, la chroniqueuse de « Quotidien » jouera son seule-en-scène dans toute la France, dès janvier 2027.",
-      "publishedAt": "2026-12-25T17:00:07Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "France",
+      "category": "Sport",
       "title": "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche",
       "summary": "Le médaillé européen et mondial en -73kg, accompagné de son petit frère, a réussi à localiser puis à sortir de sous la neige deux hommes, jeudi, près de la station de Saint François Longchamp, en Savoie.",
       "detail": "Le médaillé européen et mondial en -73kg, accompagné de son petit frère, a réussi à localiser puis à sortir de sous la neige deux hommes, jeudi, près de la station de Saint François Longchamp, en Savoie.",
       "publishedAt": "2026-12-25T16:21:28Z",
       "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
-      "summary": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
-      "detail": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
-      "publishedAt": "2026-12-25T16:20:14Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
+      "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -315,17 +601,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Politique",
-      "title": "Un ex-médecin condamné à 15 ans de prison pour viols retrouvé à Lille, après deux ans de cavale",
-      "summary": "Antoine Devulder exerçait dans le Finistère jusqu’à sa condamnation pour viols sur son ex-épouse. Il avait disparu peu avant son procès. Un mandat d’arrêt européen avait été émis à son encontre. Il faisait aussi l’objet d’une notice rouge diffusée par Interpol.",
-      "detail": "Antoine Devulder exerçait dans le Finistère jusqu’à sa condamnation pour viols sur son ex-épouse. Il avait disparu peu avant son procès. Un mandat d’arrêt européen avait été émis à son encontre. Il faisait aussi l’objet d’une notice rouge diffusée par Interpol.",
-      "publishedAt": "2026-12-25T16:18:12Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/25/un-ex-medecin-condamne-pour-viols-retrouve-a-lille-apres-deux-ans-de-cavale_6825287_3224.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Économie",
       "title": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
       "summary": "Le Congrès américain a adopté à une écrasante majorité une loi qui limite encore davantage l'accès de la Chine aux puces américaines, mais aussi à certaines technologies stratégiques venues d'autres pays.",
@@ -337,149 +612,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Monde",
-      "title": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
-      "summary": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays.",
-      "detail": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays.",
-      "publishedAt": "2026-12-25T15:54:19Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "Les lunettes connectées Meta dans le viseur des justices européennes",
-      "summary": "La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu.",
-      "detail": "La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu.",
-      "publishedAt": "2026-12-25T15:52:20Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "Sur HBO Max, « Harry Potter » s’offre un retour aux sources",
-      "summary": "La chaîne qui a diffusé « Soprano » et « Game of Thrones » s’offre un détour dans un univers plus connu avec une adaptation au long cours et de qualité de la saga créée par l’autrice J. K. Rowling.",
-      "detail": "La chaîne qui a diffusé « Soprano » et « Game of Thrones » s’offre un détour dans un univers plus connu avec une adaptation au long cours et de qualité de la saga créée par l’autrice J. K. Rowling.",
-      "publishedAt": "2026-12-25T15:50:02Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Monde",
-      "title": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
-      "summary": "Donald Trump a déclaré jeudi qu'il déciderait \"au cours des prochaines semaines\" de la nécessité ou non d'une opération armée contre La Havane.",
-      "detail": "Donald Trump a déclaré jeudi qu'il déciderait \"au cours des prochaines semaines\" de la nécessité ou non d'une opération armée contre La Havane.",
-      "publishedAt": "2026-12-25T15:47:33Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
-      "summary": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers.",
-      "detail": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers.",
-      "publishedAt": "2026-12-25T15:26:41Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
-      "summary": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
-      "detail": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
-      "publishedAt": "2026-12-25T15:21:04Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-      "summary": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
-      "detail": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
-      "publishedAt": "2026-12-25T15:03:04Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
-      "summary": "A Dunkerque et à Valenciennes, des centaines d’habitants se rassemblent pour ces moments populaires et festifs. Ces jeux de chance sont aussi l’occasion, dans un contexte de vie chère, de pouvoir gagner cartes cadeaux et lots divers.",
-      "detail": "A Dunkerque et à Valenciennes, des centaines d’habitants se rassemblent pour ces moments populaires et festifs. Ces jeux de chance sont aussi l’occasion, dans un contexte de vie chère, de pouvoir gagner cartes cadeaux et lots divers.",
-      "publishedAt": "2026-12-25T15:00:00Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "La télévision contrainte de se transformer pour éviter de disparaître",
-      "summary": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
-      "detail": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
-      "publishedAt": "2026-12-25T15:00:00Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-      "summary": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
-      "detail": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
-      "publishedAt": "2026-12-25T14:15:38Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Politique",
-      "title": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
-      "summary": "Selon le ministre des transports, le ciel américain devait connaître sa saison des fêtes la plus dense depuis vingt ans, avec plus de 305 000 vols programmés entre les 21 et 27 décembre. Vendredi, à l’aube, près de 600 annulations étaient déjà enregistrées.",
-      "detail": "Selon le ministre des transports, le ciel américain devait connaître sa saison des fêtes la plus dense depuis vingt ans, avec plus de 305 000 vols programmés entre les 21 et 27 décembre. Vendredi, à l’aube, près de 600 annulations étaient déjà enregistrées.",
-      "publishedAt": "2026-12-25T13:44:01Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sciences & tech",
-      "title": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
-      "summary": "Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat.",
-      "detail": "Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat.",
-      "publishedAt": "2026-12-25T13:33:45Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Économie",
-      "title": "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub",
-      "summary": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès.",
-      "detail": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès.",
-      "publishedAt": "2026-12-25T12:07:17Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "Sciences & tech",
       "title": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
       "summary": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
@@ -487,17 +619,6 @@
       "publishedAt": "2026-12-25T11:20:55Z",
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
-      "summary": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
-      "detail": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
-      "publishedAt": "2026-12-25T11:16:33Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -524,28 +645,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Économie",
-      "title": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a-t-elle autant la cote ?",
-      "summary": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par le format sériel.",
-      "detail": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par le format sériel.",
-      "publishedAt": "2026-12-25T10:36:59Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Faits divers",
-      "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
-      "summary": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès demandent une enquête.",
-      "detail": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès demandent une enquête.",
-      "publishedAt": "2026-12-25T10:35:43Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "France",
       "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
       "summary": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
@@ -568,17 +667,6 @@
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
     {
-      "category": "Culture",
-      "title": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
-      "summary": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue Vincent Chabault dans une tribune au « Monde ».",
-      "detail": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue Vincent Chabault dans une tribune au « Monde ».",
-      "publishedAt": "2026-12-25T09:30:06Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
       "category": "France",
       "title": "\"Le plus beau cadeau de Noël que j'aie pu recevoir\", réagit Valérie Paecht, atteinte d'un cancer du pancréas, après l'annonce de l'accès accéléré au Rasonque",
       "summary": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
@@ -586,50 +674,6 @@
       "publishedAt": "2026-12-25T09:26:16Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
-      "summary": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
-      "detail": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
-      "publishedAt": "2026-12-25T09:00:15Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sciences & tech",
-      "title": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
-      "summary": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années.",
-      "detail": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années.",
-      "publishedAt": "2026-12-25T09:00:11Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "« Las Vegas en pleine Alsace ! » : le Royal Palace de Kirrwiller, quarante-six ans de cabaret et une volonté de rivaliser avec le Moulin-Rouge",
-      "summary": "Depuis son ouverture en 1980, le cabaret alsacien, créé par Pierre Meyer, a accueilli 7 millions de spectateurs. En décembre, deux à trois spectacles ont lieu chaque jour.",
-      "detail": "Depuis son ouverture en 1980, le cabaret alsacien, créé par Pierre Meyer, a accueilli 7 millions de spectateurs. En décembre, deux à trois spectacles ont lieu chaque jour.",
-      "publishedAt": "2026-12-25T08:00:10Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/25/las-vegas-en-pleine-alsace-le-royal-palace-de-kirrwiller-quarante-six-ans-de-cabaret-et-une-volonte-de-rivaliser-avec-le-moulin-rouge_6825241_3246.html",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sciences & tech",
-      "title": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
-      "summary": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
-      "detail": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
-      "publishedAt": "2026-12-25T08:00:09Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     },
@@ -663,50 +707,6 @@
       "publishedAt": "2026-12-25T07:00:02Z",
       "source": "Franceinfo",
       "url": "https://www.franceinfo.fr/sports/campus-americains-l-eldorado-des-athletes-francais_8319981.html#xtor=RSS-3-%5Bsports%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Culture",
-      "title": "\"On l'a vécu comme une trahison\" : face aux positions transphobes de J.K. Rowling, le dilemme des fans d'Harry Potter",
-      "summary": "Une nouvelle série Harry Potter arrive vendredi 25 décembre, mais les prises de position transphobes de J.K. Rowling continuent de diviser les fans. Entre appels au boycott et attachement à la saga, certains peinent à concilier leur amour de l'œuvre avec les engagements de son autrice.",
-      "detail": "Une nouvelle série Harry Potter arrive vendredi 25 décembre, mais les prises de position transphobes de J.K. Rowling continuent de diviser les fans. Entre appels au boycott et attachement à la saga, certains peinent à concilier leur amour de l'œuvre avec les engagements de son autrice.",
-      "publishedAt": "2026-12-25T06:32:08Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sciences & tech",
-      "title": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
-      "summary": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour la santé.",
-      "detail": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour la santé.",
-      "publishedAt": "2026-12-25T05:55:46Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sport",
-      "title": "Seixas monumental, le duo Fournier Beaudry-Cizeron envoûtant, le XV de France en roi du suspense… Les 10 moments de sport les plus marquants de 2026",
-      "summary": "L'année 2026 a été riche aux grandes performances et en instants qui resteront longtemps gravés dans les mémoires.",
-      "detail": "L'année 2026 a été riche aux grandes performances et en instants qui resteront longtemps gravés dans les mémoires.",
-      "publishedAt": "2026-12-25T05:00:02Z",
-      "source": "Franceinfo",
-      "url": "https://www.franceinfo.fr/sports/seixas-monumental-le-duo-fournier-beaudry-cizeron-envoutant-le-xv-de-france-en-roi-du-suspense-les-10-moments-de-sport-les-plus-marquants-de-2026_8327886.html#xtor=RSS-3-%5Bsports%5D",
-      "facts": [],
-      "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
-    },
-    {
-      "category": "Sport",
-      "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
-      "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans une tribune au « Monde ».",
-      "detail": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans une tribune au « Monde ».",
-      "publishedAt": "2026-12-24T17:00:09Z",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
       "facts": [],
       "context": "Contenu issu du flux RSS publié par la source. Sa longueur dépend des informations fournies par le média ; consulte l’article original pour le contexte complet."
     }
